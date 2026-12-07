@@ -28,7 +28,7 @@ buildings.forEach((item) => {
 
     clone.removeAttribute('id');
     clone.classList.add('card-template');
-    clone.style.display = 'flex';
+    clone.style.display = 'grid';
 
     clone.querySelector('.item-name').textContent = item.name;
     clone.querySelector('.item-cost').textContent = `€${item.cost}`;
