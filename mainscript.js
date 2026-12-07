@@ -31,8 +31,8 @@ buildings.forEach((item) => {
     clone.style.display = 'grid';
 
     clone.querySelector('.item-name').textContent = item.name;
-    clone.querySelector('.item-cost').textContent = `€${item.cost}`;
-    clone.querySelector('.item-score').textContent = item.scorePerSecond;
+    clone.querySelector('.item-info').textContent = `€${item.cost} | ${item.scorePerSecond}`;
+    
   
 
     container.appendChild(clone);

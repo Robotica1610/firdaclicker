@@ -22,6 +22,12 @@ button {
     font-family: inherit;
 }
 
+h2 {
+    margin: 0;
+    padding: 0;
+     line-height: 30px;
+     height: 25px;
+}
 
 
 body {
@@ -211,14 +217,17 @@ body {
     display: grid;
     grid-template-columns: 1fr auto;
     align-items: center;
+    justify-content: start;
     padding: 10px;
     background-color: var(--color-4);
     border-radius: 5px;
 
     grid-template-rows: auto auto;
-    gap: 4px 12px;
+    gap: 0px 12px;
     align-items: center;
     padding: 10px;
+
+    height: 60px;
 
   
 
@@ -228,11 +237,7 @@ body {
     grid-column: 1 / -1;
 }
 
-.item-cost {
+.item-info {
     grid-column: 1;
 }
 
-.item-score {
-    grid-column: 2;
-    text-align: right;
-}
