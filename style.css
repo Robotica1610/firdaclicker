@@ -138,6 +138,7 @@ body {
     display: inline-grid;
     place-items: center;
     position: relative;
+    width: 100%;
 }
 
 .clicker-art #clicker,
