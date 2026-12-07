@@ -10,7 +10,7 @@
 
 
 
-    let score = 0;
+    let score = 1000;
     let scorePerClick = 1;
     let scorePerSecond = 0;
 
@@ -45,6 +45,9 @@
             score -= item.cost;
             item.amount++;
             scorePerSecond += item.scorePerSecond;
+            item.cost = Math.floor(item.cost * 1.15);
+            clone.querySelector('.item-cost').textContent = `€${item.cost}`;
+            clone.querySelector('.item-score').textContent = item.scorePerSecond;
         }
     });
 
