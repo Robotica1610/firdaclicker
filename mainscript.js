@@ -8,6 +8,8 @@ const buildings = [
    
 ];
 
+
+
 let score = 0;
 let scorePerClick = 1;
 let scorePerSecond = 2;
@@ -17,7 +19,7 @@ let scorePerSecond = 2;
 clicker.addEventListener("click", function() {
 
     score += scorePerClick;
-    scoreElement.innerHTML = score.toFixed(0);
+    scoreElement.innerHTML = Math.floor(score).toFixed(0);
 })
 
 setInterval(function() {
@@ -26,7 +28,7 @@ setInterval(function() {
     if (score <= 1) {
         scoreElement.innerHTML = score.toFixed(1);
     }
-    else scoreElement.innerHTML = score.toFixed(0);
+    else scoreElement.innerHTML =  Math.floor(score).toFixed(0);
 }, 100);
 
 
