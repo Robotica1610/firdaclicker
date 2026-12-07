@@ -4,8 +4,8 @@ const buildings = [
     { name : "Laptop", cost : 15, scorePerSecond : 0.1 },
     { name : "Student", cost : 100, scorePerSecond : 1 },
     { name : "Koffieautomaat", cost : 1100, scorePerSecond : 8 },
-    { name : "SLB'er", cost 12000, scorePerSecond : 47 },
-    { name : }
+    { name : "SLB'er", cost : 12000, scorePerSecond : 47 },
+    { name : "Digibord", cost : 130000, scorePerSecond : 260 }
 ];
 
 let score = 0;
