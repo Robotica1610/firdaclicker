@@ -2,13 +2,25 @@
 
 :root {
     --color-1: #285052;
-    --color-2: #FFCD00;
-    --color-3: #95CDEA;
+    --color-2: #E7B63D;
+    --color-3: #91B9CF;
+    --color-4: #B9D7A5;
+    --dark-color-1: #0e1b1d;
     --background-color: #f0f0f0;
     --text-color: #333;
 }
 
+@font-face {
+    font-family: "Work Sans";
+    src: url("fonts/work-sans-v24-latin-regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
 
+button {
+    font-family: inherit;
+}
 
 
 
@@ -16,8 +28,9 @@ body {
     margin: 0;
     padding: 0;
     min-height: 100vh;
-    grid-template-columns: repeat(3, 1fr);
     display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    font-family: "Work Sans", sans-serif;
 }
 
 .clickerbox {
@@ -27,6 +40,26 @@ body {
     place-items: center;
     user-select: none;
     background-color: var(--color-3);
+    border-right: 3px solid var(--dark-color-1);
+}
+
+.treebox {
+    grid-column: 2;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    user-select: none;
+    background-color: var(--color-1);
+    border-right: 3px solid var(--dark-color-1);
+}
+
+.shopbox {
+    grid-column: 3;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    user-select: none;
+    background-color: var(--color-2);
 }
 
 .clicker {
@@ -57,28 +90,84 @@ body {
 }
 
 
-@keyframes clicker-press {
-    0% {
-        transform: scale(1);
-    }
-    50% {
-        transform: scale(0.95);
-    }
-    100% {
-        transform: scale(1);
-    }
-}
-
 .clicker button:active {
-    animation: clicker-press 0.16s ease;
+    transform: scale(0.95);
 }
 
+.clicker > p {
+    position: relative;
+    z-index: 1;
+}
+
+.shine-effect {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 200%;
+    height: 200%;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
 
 .clicker button img {
     width: 120%;
     height: 120%;
+    max-width: 100%;
+    max-height: 100%;
     object-fit: contain;
 
     user-select: none;
+    -webkit-user-drag: none;
+    user-drag: none;
     overflow: hidden;
+}
+
+.upgradelist {
+    width: 200px;
+    margin: 0;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: var(--color-4);
+}
+
+.clicker-art {
+    display: inline-grid;
+    place-items: center;
+    position: relative;
+}
+
+.clicker-art #clicker,
+.clicker-art .shine-effect {
+    grid-area: 1 / 1;
+}
+
+.clicker-art #clicker {
+    position: relative;
+    z-index: 1;
+}
+
+.clicker-art .shine-effect {
+    top: 50%;
+    left: 50%;
+    width: 140%;
+    height: auto;
+    position: absolute;
+    z-index: 0;
+    opacity: 0.75;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    animation: shine-rotate 8s linear infinite;
+}
+
+@keyframes shine-rotate {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
 }

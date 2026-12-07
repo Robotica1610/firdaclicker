@@ -1,4 +1,4 @@
- const clicker = document.getElementById("clicker");
+const clicker = document.getElementById("clicker");
 const scoreElement = document.getElementById("score");
 
 let score = 0;
