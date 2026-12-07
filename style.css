@@ -209,13 +209,31 @@ body {
 }
 
 .card-template {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr auto;
     align-items: center;
     padding: 10px;
     background-color: var(--color-4);
     border-radius: 5px;
 
-    height: 40px;
+    grid-template-rows: auto auto;
+    gap: 4px 12px;
+    align-items: center;
+    padding: 10px;
 
+  
+
+}
+
+.item-name {
+    grid-column: 1 / -1;
+}
+
+.item-cost {
+    grid-column: 1;
+}
+
+.item-score {
+    grid-column: 2;
+    text-align: right;
 }

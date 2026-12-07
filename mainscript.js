@@ -63,6 +63,9 @@
         }
         else scoreElement.innerHTML =  Math.floor(score).toFixed(0);
     }, 100);
+    clone.removeAttribute('id');
+    clone.classList.add('card-template');
+    clone.style.display = 'grid';
 
 
 
