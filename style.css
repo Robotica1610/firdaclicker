@@ -26,27 +26,35 @@ button {
 
 body {
     margin: 0;
-    padding: 0;
     min-height: 100vh;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     font-family: "Work Sans", sans-serif;
+    height: 100vh;
+    overflow-y: hidden;
+    grid-template-rows: minmax(0, 1fr);
 }
 
 .clickerbox {
     grid-column: 1;
-    min-height: 100vh;
     display: grid;
+    place-items: center;
+    min-height: 100%;
+    min-height: 0;
     place-items: center;
     user-select: none;
     background-color: var(--color-3);
     border-right: 3px solid var(--dark-color-1);
+    min-height: 0;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    
 }
-
 .treebox {
     grid-column: 2;
-    min-height: 100vh;
-    display: grid;
+    min-height: 100%;
+        min-height: 0;
     place-items: center;
     user-select: none;
     background-color: var(--color-1);
@@ -55,12 +63,22 @@ body {
 
 .shopbox {
     grid-column: 3;
-    min-height: 100vh;
+    min-height: 100%;
     display: grid;
-    place-items: center;
+    min-height: 0;
+    margin: 0;
     user-select: none;
     background-color: var(--color-2);
+    padding: 20px;
+    grid-template-rows: 120px 1fr;
+    align-items: start;
+    justify-content: stretch;
+    padding: 0;
+   
+   
 }
+
+
 
 .clicker {
     width: 200px;
@@ -70,6 +88,8 @@ body {
     flex-direction: column;
     align-items: center;
     text-align: center;
+    place-self: center;
+    
 }
 
 .clicker button {
@@ -94,21 +114,16 @@ body {
     transform: scale(0.95);
 }
 
-.clicker > p {
+.clicker p {
     position: relative;
-    z-index: 1;
+    z-index: 10;
 }
 
-.shine-effect {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 200%;
-    height: 200%;
-    pointer-events: none;
-    opacity: 0;
-    transition: opacity 0.3s ease-in-out;
+.clicker h1 {
+    position: relative;
+    z-index: 10;
 }
+
 
 .clicker button img {
     width: 120%;
@@ -119,7 +134,6 @@ body {
 
     user-select: none;
     -webkit-user-drag: none;
-    user-drag: none;
     overflow: hidden;
 }
 
@@ -134,30 +148,32 @@ body {
     background-color: var(--color-4);
 }
 
-.clicker-art {
+.clicker-button {
     display: inline-grid;
     place-items: center;
     position: relative;
 }
 
-.clicker-art #clicker,
-.clicker-art .shine-effect {
+.clicker-button #clicker,
+.clicker-button .shine-effect {
     grid-area: 1 / 1;
 }
 
-.clicker-art #clicker {
+.clicker-button #clicker {
     position: relative;
     z-index: 1;
 }
 
-.clicker-art .shine-effect {
+.clicker-button .shine-effect {
     top: 50%;
     left: 50%;
-    width: 140%;
+    width: 180%;
     height: auto;
     position: absolute;
     z-index: 0;
     opacity: 0.75;
+
+
     pointer-events: none;
     transform: translate(-50%, -50%);
     animation: shine-rotate 8s linear infinite;
@@ -170,4 +186,14 @@ body {
     to {
         transform: translate(-50%, -50%) rotate(360deg);
     }
+}
+
+.buildings-top {
+    width: 100%;
+    height: 120px;
+    background-color: var(--color-3);
+    border-bottom: 3px solid var(--dark-color-1);
+    align-self: start;
+    grid-row: 1;
+    box-sizing: border-box;
 }
