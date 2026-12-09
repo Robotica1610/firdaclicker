@@ -31,10 +31,10 @@
         clone.classList.add('card-template');
         clone.style.display = 'flex';
 
-        clone.querySelector('.item-name').textContent = item.name;
-        clone.querySelector('.item-cost').textContent = `€${item.cost}`;
-        clone.querySelector('.item-score').textContent = item.scorePerSecond;
-    
+    clone.querySelector('.item-name').textContent = item.name;
+    clone.querySelector('.item-cost').textContent = `€${item.cost}`;
+    clone.querySelector('.item-score').textContent = item.scorePerSecond;
+  
 
         container.appendChild(clone);
 
