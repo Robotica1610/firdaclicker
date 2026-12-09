@@ -80,6 +80,7 @@ body {
     align-items: start;
     justify-content: stretch;
     padding: 0;
+    overflow: scroll;
    
    
 }
