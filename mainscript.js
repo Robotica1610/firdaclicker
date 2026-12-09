@@ -12,10 +12,13 @@
     {name : "Schoolgebouw", cost : 5.1e9, scorePerSecond : 260000, amount : 0 },
 ];
 
+const suffixes = ["Million", "Billion", "Trillion", "Quadrillion", "Quintillion", "Sextillion", "Septillion", "Octillion", "Nonillion", "Decillion"];
+
 
     let score = 0;
     let scorePerClick = 1;
     let scorePerSecond = 0;
+
 
 
 
