@@ -52,7 +52,7 @@ body {
     background-color: var(--color-3);
     border-right: 3px solid var(--dark-color-1);
     min-height: 0;
-    align-items: center;
+    align-items: start;
     justify-content: center;
     position: relative;
     
@@ -60,11 +60,12 @@ body {
 .treebox {
     grid-column: 2;
     min-height: 100%;
-        min-height: 0;
+    min-height: 0;
     place-items: center;
     user-select: none;
     background-color: var(--color-1);
     border-right: 3px solid var(--dark-color-1);
+    width: 55vw;
 }
 
 .shopbox {
@@ -94,7 +95,8 @@ body {
     flex-direction: column;
     align-items: center;
     text-align: center;
-    place-self: center;
+    place-self: start;
+    margin-top: 20px;
     
 }
 
@@ -109,6 +111,7 @@ body {
     place-items: center;
     transition: transform 0.16s ease, filter 0.16s ease;
     user-select: none;
+    margin-top: 40px;
 }
 
 .clicker button:hover {
@@ -122,6 +125,7 @@ body {
 
 .clicker p {
     position: relative;
+    margin-top: 40px;
     z-index: 10;
 }
 
